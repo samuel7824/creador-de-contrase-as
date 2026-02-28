@@ -1,0 +1,18 @@
+import random
+
+
+caracteres = "13465789"
+
+
+longitud = int(input("¿de que longitud es quieres la contraseña? "))
+
+
+contraseña_generada = ""
+
+
+for i in range(longitud):
+
+    contraseña_generada += random.choice(caracteres)
+
+
+print("Tu nueva contraseña es:", contraseña_generada)
